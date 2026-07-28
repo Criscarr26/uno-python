@@ -1,26 +1,25 @@
-# UNO — Agente IA con Minimax y poda alfa-beta
+# UNO — AI agent with Minimax and alpha-beta pruning
 
-Implementación completa del juego de cartas **UNO** en Python con un agente inteligente
-que decide sus jugadas usando **Minimax con poda alfa-beta e Iterative Deepening Search (IDS)**.
+Complete implementation of the **UNO** card game in Python with an intelligent agent
+that decides its moves using **Minimax with alpha-beta pruning and Iterative Deepening Search (IDS)**.
 
-Proyecto de *Introducción a la Inteligencia Artificial* (ITLA).
+*Introduction to Artificial Intelligence* project (ITLA).
 
-## Contenido
+## Contents
 
-- **Juego de UNO completo**: mazo oficial de 108 cartas, cartas especiales
-  (Saltar, Reversa, +2, Comodín, +4), reciclaje del descarte y sistema de puntos.
-- **Agente Minimax**: búsqueda adversarial con poda alfa-beta, límite de tiempo
-  configurable y profundización iterativa.
-- **6 heurísticas de evaluación**: cartas restantes, estado UNO, diversidad de colores,
-  cartas especiales, presión de oponentes y valor de cartas altas.
-- **Benchmarking**: el agente se enfrenta a 4 tipos de oponentes (Random, Greedy,
-  Worst y otra IA experta) con distintas configuraciones de heurísticas y tiempo.
-- **Visualizaciones**: gráficas de tasa de victoria, nodos expandidos y profundidad
-  del árbol con matplotlib.
+- **Complete UNO game**: official 108-card deck, special cards
+  (Skip, Reverse, +2, Wild, +4), discard-pile recycling and a scoring system.
+- **Minimax agent**: adversarial search with alpha-beta pruning, configurable
+  time limit and iterative deepening.
+- **6 evaluation heuristics**: cards left, UNO state, color diversity,
+  special cards, opponent pressure and high-card value.
+- **Benchmarking**: the agent faces 4 opponent types (Random, Greedy,
+  Worst and another expert AI) with different heuristic and time configurations.
+- **Visualizations**: win-rate, expanded-nodes and tree-depth charts with matplotlib.
 
-## Cómo ejecutarlo
+## How to run it
 
-Abrir [`uno.ipynb`](uno.ipynb) en Jupyter o Google Colab y ejecutar las celdas en orden.
-La última sección corre el benchmark completo y una partida de demostración IA vs Greedy.
+Open [`uno.ipynb`](uno.ipynb) in Jupyter or Google Colab and run the cells in order.
+The last section runs the full benchmark and a demo AI vs Greedy match.
 
-Dependencias: `matplotlib`, `numpy` (preinstaladas en Colab).
+Dependencies: `matplotlib`, `numpy` (preinstalled on Colab).
